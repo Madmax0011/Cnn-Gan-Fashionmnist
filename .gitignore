@@ -1,0 +1,22 @@
+# Python virtual environment
+.venv/
+venv/
+env/
+
+# Dataset (auto-downloaded by torchvision)
+data/
+
+# macOS metadata
+.DS_Store
+**/.DS_Store
+
+# Assessment-specific files
+count_jupyter_nb_words.py
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
